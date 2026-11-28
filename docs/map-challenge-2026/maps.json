@@ -453,16 +453,17 @@
     "day": 29,
     "theme": "Raster",
     "date": "2026-11-29",
-    "title": "The cheapest path across a cost surface",
-    "blurb": "For the Raster prompt: a cost surface of 100 meter cells between Kerrville and Brenham, built from public land cover, elevation, protected area and critical habitat data. The blue line is the cheapest path between two existing substations, found with route_corridor() from the spopt R package: 145 miles against 132 in a straight line, at 34% less modeled cost. It demonstrates a method and is not a proposed line.",
-    "alt": "A raster map of Central Texas from Kerrville to Brenham, shaded from pale cream on open land to dark red-brown in Austin, San Antonio and other costly areas, with dark slate patches for land closed to the route. A dark blue line runs east from the Kendall substation to the Fayetteville substation, bending south of the dashed straight line between them, with two lighter blue alternatives looping north past Bastrop and south past New Braunfels. A legend gives the cost to cross from 1x to 100x or more against flat open land.",
+    "title": "Routing across all of Texas",
+    "blurb": "For the Raster prompt, a 50 second video: a cost surface of 68.8 million 100 meter cells covering Texas, built from public land cover, elevation, protected area and critical habitat data. route_corridor() from the spopt R package builds one graph and routes through ordered waypoints, from the North McCamey substation in West Texas through Benbrook and Decker to Zenith near Houston: 636 miles, solved in 2.3 seconds. It demonstrates a method and is not a proposed line.",
+    "alt": "Still from the video. A map of Texas shaded from pale cream on open land to orange and dark red in cities and along rivers and the coast, with dark slate patches closed to the route. A dark blue line runs from North McCamey in West Texas northeast to Benbrook, south to Decker and southeast to Zenith near Houston. A lighter blue line runs more directly from North McCamey to Zenith. Captions at upper left read Routing across all of Texas with route_corridor() and A demonstration of the method, not a proposed line.",
     "tags": [
       "Infra",
       "Texas"
     ],
     "image": "map-challenge-2026/img/day29.jpg",
     "thumb": "map-challenge-2026/img/day29-thumb.jpg",
-    "live": "map-challenge-2026/maps/day29/",
+    "live": "map-challenge-2026/video/day29-route-corridor.mp4",
+    "live_label": "Watch the video",
     "post": null,
     "status": "published"
   },

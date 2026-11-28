@@ -11,6 +11,7 @@ resources:
   - map-challenge-2026/gallery.js
   - map-challenge-2026/img/*.jpg
   - map-challenge-2026/maps/**
+  - map-challenge-2026/video/*.mp4
 ---
 
 ```{=html}
