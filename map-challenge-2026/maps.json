@@ -453,16 +453,16 @@
     "day": 29,
     "theme": "Raster",
     "date": "2026-11-29",
-    "title": "Routing across all of Texas",
-    "blurb": "For the Raster prompt, a 50 second video: a cost surface of 68.8 million 100 meter cells covering Texas, built from public land cover, elevation, protected area and critical habitat data. route_corridor() from the spopt R package builds one graph and routes through ordered waypoints, from the North McCamey substation in West Texas through Benbrook and Decker to Zenith near Houston: 636 miles, solved in 2.3 seconds. It demonstrates a method and is not a proposed line.",
-    "alt": "Still from the video. A map of Texas shaded from pale cream on open land to orange and dark red in cities and along rivers and the coast, with dark slate patches closed to the route. A dark blue line runs from North McCamey in West Texas northeast to Benbrook, south to Decker and southeast to Zenith near Houston. A lighter blue line runs more directly from North McCamey to Zenith. Captions at upper left read Routing across all of Texas with route_corridor() and A demonstration of the method, not a proposed line.",
+    "title": "Routing every West Virginia well pad with spopt",
+    "blurb": "For the Raster prompt, a 90 second video. A 30 meter cost surface over West Virginia and southeastern Ohio, built from slope and land cover with the weights from the spopt-r docs. route_corridor() routes each of West Virginia's 1,035 active horizontal well pads to one of its three nearest disposal wells, 3,105 routes on one graph, and the lowest-cost routes merge into a 6,628 km network. It demonstrates a method and is not a proposed pipeline system.",
+    "alt": "Still from the video. A 3D view over the hills of north-central West Virginia, colored as a cost surface from pale lavender in the cheaper valleys to deep purple on steep forested ridges. Yellow modeled pipeline routes follow the pale valleys and join into thicker lines toward a disposal well labeled Ritchie Hunter 2 on the horizon. A caption at upper left reads Along the route, and a legend gives the cost to cross a cell from 1x to 30x or more against flat pasture.",
     "tags": [
-      "Infra",
-      "Texas"
+      "O&G",
+      "Infra"
     ],
     "image": "map-challenge-2026/img/day29.jpg",
     "thumb": "map-challenge-2026/img/day29-thumb.jpg",
-    "live": "map-challenge-2026/video/day29-route-corridor.mp4",
+    "live": "map-challenge-2026/video/day29-wv-pipelines.mp4",
     "live_label": "Watch the video",
     "post": null,
     "status": "published"
