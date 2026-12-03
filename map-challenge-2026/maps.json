@@ -471,14 +471,19 @@
     "day": 30,
     "theme": "Pen & paper",
     "date": "2026-11-30",
-    "title": null,
-    "blurb": null,
-    "alt": null,
-    "tags": [],
-    "image": null,
-    "thumb": null,
-    "live": null,
+    "title": "Reading a handwritten 1920 lease in Land Intelligence",
+    "blurb": "For the Pen & paper prompt, a 51 second video. A 1920 assignment of an oil and gas lease from Reeves County, Texas, filled in by hand in cursive on a printed form, goes into Land Intelligence. AI reads its two handwritten land descriptions: the north third of Section 35, Block 5, H&GN RR Co survey, and the northeast quarter of that section's northeast quarter, containing 40 acres. The deed gives no bearings or distances, so each description is drawn from the section's boundary: 211.7 acres and 39.6 acres, the 40 acre tract inside the north third. Land Intelligence is a research and drafting aid, not a survey.",
+    "alt": "Still from the video. The Land Intelligence app with a scanned 1920 form titled Assignment of Oil and Gas Lease on the left, filled in by hand in cursive with the north one-third of Section 35, Block 5, H&GN RR Co survey and a 40 acre description below it. On the right, the extracted text gives both descriptions in type, and a notice reads Legal description ready. Check the text, then extract the calls.",
+    "tags": [
+      "AI",
+      "O&G",
+      "Texas"
+    ],
+    "image": "map-challenge-2026/img/day30.jpg",
+    "thumb": "map-challenge-2026/img/day30-thumb.jpg",
+    "live": "map-challenge-2026/video/day30-land-intelligence.mp4",
+    "live_label": "Watch the video",
     "post": null,
-    "status": "upcoming"
+    "status": "published"
   }
 ]
